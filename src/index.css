@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+    background: #0B211C;
+  }
+  body {
+    @apply bg-pearl font-sans text-[17px] leading-[1.65] text-charcoal antialiased;
+    overflow-x: hidden;
+    font-feature-settings: 'kern', 'liga';
+  }
+  ::selection { background: #C4A46C; color: #0B211C; }
+  h1, h2, h3, h4 { font-optical-sizing: auto; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  img { -webkit-user-drag: none; }
+  :focus-visible { outline: 2px solid #C4A46C; outline-offset: 4px; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12; }
+  /* Section label: small italic serif, sentence case — names the section, nothing more. */
+  .kicker { @apply font-serif text-[1.05rem] italic text-gold-dark; }
+  .kicker-light { @apply font-serif text-[1.05rem] italic text-gold-light; }
+  .body-lg { @apply text-[1.1rem] leading-[1.75] sm:text-[1.2rem]; }
+  /* Fine champagne hairline that draws in on reveal */
+  .rule { @apply block h-px w-16 bg-gold; }
+}
+
+/* Film grain over the dark sections — barely there, adds depth to flat colour. */
+.grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Clip horizontal overflow from decorative elements without breaking sticky. */
+#main, footer { overflow-x: clip; }
+
+/* Thin scrollbar for horizontal tracks */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

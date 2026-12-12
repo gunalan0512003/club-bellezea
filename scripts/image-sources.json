@@ -1,0 +1,213 @@
+{
+ "_about": "Official Nambiar Club Bellezea photography from the nambiarbuilders.com media library. 'file' is the path under /wp-content/uploads/. 'onHospitalityPage' / 'officialSection' record where the photo appears on https://nambiarbuilders.com/hospitality/ (verified 12 Dec 2026 by inspecting the page's HTML, CSS backgrounds and data-bg attributes). Photos with onHospitalityPage:false are other official Club Bellezea photos from the same media library that V2 already used. 'crop' is [left, top, right, bottom] as fractions of the original. 'note' flags images that look illustrative. 'w'/'h' are the original pixel sizes.",
+ "base": "https://nambiarbuilders.com/wp-content/uploads/",
+ "photos": {
+  "hero": {
+   "file": "2025/07/header-hospitality-v2.jpg",
+   "w": 1920,
+   "h": 1080,
+   "officialSection": "Hero — \"Nambiar Club Bellezea – Luxury Hospitality & Club in Bangalore\"",
+   "onHospitalityPage": true
+  },
+  "poolPanorama": {
+   "file": "2025/07/header-hospitality.jpg",
+   "w": 1920,
+   "h": 1080,
+   "onHospitalityPage": false
+  },
+  "cafeMacaron": {
+   "file": "2025/07/Cafe-Macaron-new.jpg",
+   "w": 1920,
+   "h": 1080,
+   "officialSection": "Café Macaron",
+   "onHospitalityPage": true
+  },
+  "premiumRoom": {
+   "file": "2025/08/premium-room.jpg",
+   "w": 1920,
+   "h": 1080,
+   "officialSection": "Premium Room",
+   "onHospitalityPage": true
+  },
+  "premiumRoomDetail": {
+   "file": "2023/07/premium-room-v2.jpg",
+   "w": 750,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "standardRoom": {
+   "file": "2025/07/Standard-Room.jpg",
+   "w": 1920,
+   "h": 1080,
+   "officialSection": "Standard Room",
+   "onHospitalityPage": true
+  },
+  "accommodation": {
+   "file": "2025/07/Accomodation-new.jpg",
+   "w": 800,
+   "h": 1200,
+   "officialSection": "\"Peace & Privacy\" → Accommodation",
+   "onHospitalityPage": true
+  },
+  "queenRoom": {
+   "file": "2025/07/qween-room-v2.jpg",
+   "w": 750,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "twinRoom": {
+   "file": "2025/07/twin-room-v2.jpg",
+   "w": 750,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "bistroLounge": {
+   "file": "2025/07/Cafe-Bistro-Lounge-new.jpg",
+   "w": 800,
+   "h": 1200,
+   "officialSection": "\"Peace & Privacy\" → Café, Bistro & Lounge",
+   "onHospitalityPage": true
+  },
+  "cafeInterior": {
+   "file": "2025/07/cafe.jpg",
+   "w": 500,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "restaurantBar": {
+   "file": "2023/07/hospitality-multi-cuisine-rest-bar.jpg",
+   "note": "illustrative",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "restaurantEvening": {
+   "file": "2025/07/bw-restaurant-v2.jpg",
+   "w": 1920,
+   "h": 1000,
+   "officialSection": "\"Celebrate with Elegance\" (events)",
+   "onHospitalityPage": true
+  },
+  "diningHall": {
+   "file": "2025/07/hospitality-bw-img01.jpg",
+   "w": 1920,
+   "h": 1000,
+   "onHospitalityPage": false
+  },
+  "spaSalon": {
+   "file": "2025/07/Spa-n-Salon-new.jpg",
+   "w": 800,
+   "h": 1200,
+   "officialSection": "\"Peace & Privacy\" → Spa & Salon",
+   "onHospitalityPage": true
+  },
+  "spaMassage": {
+   "file": "2025/07/bw-spa-v2.jpg",
+   "w": 1920,
+   "h": 1000,
+   "officialSection": "\"Where Silence Restores the Soul\" (wellness)",
+   "onHospitalityPage": true
+  },
+  "spaRitual": {
+   "file": "2025/07/hospitality-bw-img02.jpg",
+   "w": 1920,
+   "h": 1000,
+   "onHospitalityPage": false
+  },
+  "outdoorPool": {
+   "file": "2023/07/hospitality-outdoor-pool.jpg",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "poolside": {
+   "file": "2023/07/hospitality-amenities-swimming-pool.jpg",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "poolTerrace": {
+   "file": "2022/11/bellezea-swimming-pool.jpg",
+   "w": 500,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "poolNight": {
+   "file": "2022/11/bellezea-360-clubhouse.jpg",
+   "w": 500,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "indoorPool": {
+   "file": "2023/07/hospitality-indoor-heated-pool.jpg",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "squashPlay": {
+   "file": "2025/07/hospitality-bw-img03.jpg",
+   "w": 1920,
+   "h": 1000,
+   "officialSection": "\"A Court for the Committed\" (sports)",
+   "onHospitalityPage": true
+  },
+  "badmintonCourt": {
+   "file": "2022/11/bellezea-badminton-courtl.jpg",
+   "w": 500,
+   "h": 500,
+   "onHospitalityPage": false
+  },
+  "tableTennis": {
+   "file": "2023/07/hospitality-table-tennis.jpg",
+   "note": "illustrative",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "billiards": {
+   "file": "2023/07/hospitality-billiards.jpg",
+   "note": "illustrative",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "gym": {
+   "file": "2018/11/GYM-bellezea.png",
+   "crop": [
+    0.03,
+    0.05,
+    0.97,
+    0.52
+   ],
+   "w": 599,
+   "h": 600,
+   "onHospitalityPage": false
+  },
+  "conference": {
+   "file": "2023/07/hospitality-conference-space.jpg",
+   "note": "illustrative",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "meetingRoom": {
+   "file": "2023/07/hospitality-meeting-room.jpg",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "banquetHall": {
+   "file": "2023/07/hospitality-banqueting-halls.jpg",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  },
+  "banquetHallWide": {
+   "file": "2023/07/hospitality-amenities-banquet-hall.jpg",
+   "w": 700,
+   "h": 473,
+   "onHospitalityPage": false
+  }
+ },
+ "verified": "2026-12-12"
+}
